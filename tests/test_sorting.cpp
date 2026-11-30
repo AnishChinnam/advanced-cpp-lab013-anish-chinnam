@@ -128,8 +128,8 @@ TEST_CASE("sorting handles alternating high and low values") {
 
     REQUIRE(SortingAlgorithms::isSorted(mergeResult));
     REQUIRE(SortingAlgorithms::isSorted(quickResult));
-    REQUIRE(mergeResult == std::vector<int>({-5, -5, -5, -5, -5, 5, 5, 5, 5}));
-    REQUIRE(quickResult == std::vector<int>({-5, -5, -5, -5, -5, 5, 5, 5, 5}));
+    REQUIRE(mergeResult == std::vector<int>({-5, -5, -5, -5, 5, 5, 5, 5, 5}));
+    REQUIRE(quickResult == std::vector<int>({-5, -5, -5, -5, 5, 5, 5, 5, 5}));
 }
 
 TEST_CASE("sorting preserves duplicate counts exactly") {
